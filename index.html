@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; img-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Open Wellness AI Toolkit</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="core.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="shell top"><a class="brand" href="#home">OPEN WELLNESS <span>AI TOOLKIT</span></a><div class="langs" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="ta" aria-pressed="false" lang="ta">தமிழ்</button></div></div></header>
+<main class="shell" id="home">
+<section class="intro"><p class="eyebrow" data-t="kicker"></p><h1 data-t="hero"></h1><p data-t="intro"></p><div class="privacy"><span aria-hidden="true">✓</span> <span data-t="private"></span></div></section>
+<nav aria-label="Tools"><a href="#assessment" data-t="assessment"></a><a href="#bmi" data-t="bmi"></a><a href="#daily" data-t="daily"></a></nav>
+<div class="tools">
+<section class="panel" id="assessment"><h2 data-t="assessment"></h2><p data-t="assessmentIntro"></p><form id="assessmentForm"><div id="assessmentQuestions"></div><button type="submit" data-t="review"></button></form><div class="result" id="assessmentResult" role="status" aria-live="polite" hidden></div></section>
+<section class="panel" id="bmi"><h2 data-t="bmi"></h2><p data-t="bmiIntro"></p><form id="bmiForm">
+<label for="height" data-t="height"></label><input id="height" type="number" min="90" max="275" step="any" required inputmode="decimal" autocomplete="off" placeholder="170">
+<label for="weight" data-t="weight"></label><input id="weight" type="number" min="25" max="450" step="any" required inputmode="decimal" autocomplete="off" placeholder="65">
+<label class="confirm"><input id="adult" type="checkbox" required><span data-t="adult"></span></label>
+<button type="submit" data-t="calculate"></button></form><div class="result" id="bmiResult" role="status" hidden></div><p class="small" data-t="bmiCaution"></p></section>
+<section class="panel" id="daily"><h2 data-t="daily"></h2><p data-t="dailyIntro"></p><form id="dailyForm"><div id="dailyQuestions"></div><button type="submit" data-t="score"></button></form><div class="result" id="dailyResult" role="status" hidden></div><p class="small" data-t="scoreCaution"></p></section>
+</div>
+<section class="footer-note"><h2 data-t="safetyTitle"></h2><p data-t="safety"></p><button id="clear" type="button" class="secondary" data-t="clear"></button><p id="clearStatus" role="status"></p></section>
+</main>
+<footer class="shell"><p data-t="footer"></p><p>v0.1.0 · MIT License · <a href="https://www.cdc.gov/bmi/adult-calculator/" target="_blank" rel="noreferrer noopener">CDC BMI reference</a></p></footer>
+</body>
+</html>
